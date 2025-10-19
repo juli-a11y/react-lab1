@@ -16,6 +16,7 @@ function App() {
 
   useEffect(() => {
     setIsLoad(true);
+
     setTimeout(() => {
       setIsLoad(false);
     }, 3000);
